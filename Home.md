@@ -4,7 +4,7 @@ Cleaned up interface and adding new features.
 
 Version 1.52 Released Please create an issue or comment in the [user forum](http://groups.google.com/group/ew-ergodex-dx1-driver-discuss) if you encounter any issues with this version.
 
-New Features Added:
+# New Features Added:
 * App switching is more stable on 64bit systems and should detect apps better
 * DX1Utility will now run as a 64bit Application, instead of an x86 app on 64bit OSes
 * Moved all keymap files to central location (My Documents\DX1Profiles)
@@ -20,21 +20,21 @@ If you are already using the driver from PolygonalHell, or an older version of t
 
 Additional new features to come.
 
-New Google Group Forum
+# New Google Group Forum
 For those having questions or wanting to discuss the new driver I have added a Google Group forum for the driver.
 
 [http://groups.google.com/group/ew-ergodex-dx1-driver-discuss](http://groups.google.com/group/ew-ergodex-dx1-driver-discuss)
 
-New Interface
+# New Interface
 
 
-Installation
+# Installation
 Please see the Driver Installation Page for instructions on installing the driver in Windows Vista, 7 and 8.
 
-How to use
+# How to use
 Please refer to the DX1Utility Page for instructions.
 
-Version History
+# Version History
 Version History
 
-I am not the creator of the DX1, and all rights remain owned by Ergodex. I also did not create the driver included in the downloads, and include them with implied permission from Rob Povey the original creator of the drivers.
+_I am not the creator of the DX1, and all rights remain owned by Ergodex. I also did not create the driver included in the downloads, and include them with implied permission from Rob Povey the original creator of the drivers._
