@@ -4,6 +4,8 @@ Cleaned up interface and adding new features.
 
 Version 1.52 Released Please create an issue or comment in the [user forum](http://groups.google.com/group/ew-ergodex-dx1-driver-discuss) if you encounter any issues with this version.
 
+Download from [Here](https://github.com/EarthwormO/ew-ergodex-dx1-driver/releases)
+
 # New Features Added:
 * App switching is more stable on 64bit systems and should detect apps better
 * DX1Utility will now run as a 64bit Application, instead of an x86 app on 64bit OSes
