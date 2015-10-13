@@ -2,7 +2,7 @@ Drivers and application based on the code from [http://polygonalhell.blogspot.co
 
 Cleaned up interface and adding new features.
 
-Version 1.52 Released Please create an issue or comment in the [user forum](http://groups.google.com/group/ew-ergodex-dx1-driver-discuss) if you encounter any issues with this version.
+Version 1.6 Released Please create an issue or comment in the [user forum](http://groups.google.com/group/ew-ergodex-dx1-driver-discuss) if you encounter any issues with this version.
 
 Download from **[Here](https://github.com/EarthwormO/ew-ergodex-dx1-driver/releases)**
 
@@ -17,6 +17,7 @@ Download from **[Here](https://github.com/EarthwormO/ew-ergodex-dx1-driver/relea
 * See Version History for list of changes with 1.3
 * Special Keys are now available, currently including Mouse Buttons, Media keys and Volume control, more to come
 * Added new option to Profile Properties to create a new profile with all keys Unassigned.
+* Toggle Key commands available.  Press a DX1 key to get the key pressed, press the DX1 key again to un-press the key.
 
 If you are already using the driver from PolygonalHell, or an older version of the DX1Utility from here there are no changes to the driver itself, just use the new DX1Utility.exe for the new features.
 
